@@ -1,0 +1,21 @@
+{
+  "name": "adwf_ext",
+  "version": "1.0.0",
+  "description": "��#\u0000 \u00002\u00004\u0000c\u0000s\u00000\u00009\u00000\u0000_\u0000a\u0000w\u0000d\u0000t\u0000_\u0000e\u0000x\u0000t\u0000_\u0000p\u0000r\u0000a\u0000c\u0000_\u0000s\u0000e\u0000t\u0000B\u0000\r\u0000 \u0000",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Jigar-CS/24cs090_awdt_ext_prac_setB.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Jigar-CS/24cs090_awdt_ext_prac_setB/issues"
+  },
+  "homepage": "https://github.com/Jigar-CS/24cs090_awdt_ext_prac_setB#readme"
+}
